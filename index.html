@@ -1,0 +1,159 @@
+<!DOCTYPE html> 
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+  </head>
+  <!-- Student Registration Form -->
+  <body>
+    <!-- Form Method: Post -->
+    <form action="" method="post">
+      <!-- Form Elements -->
+      <table>
+        <tr>
+          <dt>
+            <h1>Student Registration Form</h1>
+          </dt>
+        </tr>
+        <!-- label tage use: Accessibility for screen readers -->
+        <tr>
+          <td>
+            <label for="Number">Roll Number:</label>
+          </td>
+          <!-- (intput tage) very important for user interaction -->
+          <td>
+            <input type="number" required placeholder="Enter Roll Number" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="Name">Student Name:</label>
+          </td>
+          <td>
+            <input type="text" required placeholder="First your Name" />
+            - <input type="text" required placeholder="Last Name" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="Father Name">Father Name</label>
+          </td>
+          <td><input type="text" required placehoder="Father Name" /></td>
+        </tr>
+        <tr>
+          <td>Date of Birth :</td>
+          <td>
+            <input type="text" required placeholder="Day" />
+            <input type="text" required placeholder="Month" />
+            <input type="text" required placeholder="Year" />
+            <i>(DD-MM-YYYY)</i>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="Number">Mobile Number</label>
+          </td>
+          <td>
+            <input type="text" required size="1" value="+92" />
+            <input type="text" required placeholder="Enter you Number" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="email">Email:</label>
+          </td>
+          <td>
+            <input type="email" required placeholder="Enter Email" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="password">Password</label>
+          </td>
+          <td>
+            <input
+              type="password"
+              required
+              placeholder="Enter Password"
+              name=""
+              id=""
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="Genderd">Genderd</label>
+          </td>
+          <td>
+            <input type="radio" required name="genderd" /> Male
+            <input type="radio" required name="genderd" id="" /> Female
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="Department">Department</label>
+          </td>
+          <td>
+            <input type="checkbox" />Mechanical
+
+            <input type="checkbox" />Civil <input type="checkbox" />CSE
+            <input type="checkbox" />ECS <input type="checkbox" />SMIT
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="Course" aria-required="true">Course</label>
+          </td>
+          <td>
+            <select name="course" required>
+              Course
+
+              <option value="Math">
+                .........Select Current Couse's..........
+              </option>
+              <option value="Math">Math</option>
+              <option value="css">Css</option>
+              <option value="civil">Civil</option>
+              <option value="SMIT">IT</option>
+              <option value="Physics">Physics</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="Photo">Select Photo</label>
+          </td>
+          <td>
+            <input required type="file" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="City">City</label>
+          </td>
+          <td>
+            <input type="text" required />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="Address">Address</label>
+          </td>
+          <td>
+            <textarea name="address" required></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="submit" value="Register" required />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
